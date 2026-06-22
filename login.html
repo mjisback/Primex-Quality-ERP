@@ -1,0 +1,22 @@
+
+<html><head><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="header">Primex Production ERP</div>
+<div class="container">
+<input id="u" placeholder="Username">
+<input id="p" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+<script>
+function login(){
+ fetch('http://localhost:3000/login',{
+ method:'POST',
+ headers:{'Content-Type':'application/json'},
+ body:JSON.stringify({username:u.value,password:p.value})
+ }).then(r=>r.json()).then(d=>{
+ if(d.status==='success') location='dashboard.html';
+ else alert('Invalid');
+ });
+}
+</script>
+</body></html>

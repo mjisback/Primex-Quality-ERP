@@ -1,0 +1,10 @@
+
+body{font-family:Arial;margin:0;background:#f4f6f9;}
+.header{background:#0d2b5c;color:#fff;padding:15px;font-size:20px;}
+.container{padding:20px;}
+.card{padding:15px;margin:10px;border-radius:10px;color:white;}
+.green{background:#2e7d32;}
+.orange{background:#ef6c00;}
+.red{background:#c62828;}
+input,select{width:100%;padding:10px;margin:5px;}
+button{background:#0d2b5c;color:#fff;padding:10px;border:none;}

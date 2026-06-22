@@ -1,0 +1,19 @@
+
+<html><head><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="header">Dashboard</div>
+<div class="container" id="cards"></div>
+<script>
+fetch('http://localhost:3000/dashboard')
+.then(r=>r.json()).then(data=>{
+ let c=document.getElementById("cards");
+ data.forEach(d=>{
+  let color=d.status==='RED'?'red':d.status==='ORANGE'?'orange':'green';
+  let div=document.createElement("div");
+  div.className='card '+color;
+  div.innerHTML=`<h3>${d.part_name}</h3><p>Stock:${d.closing}</p><p>Coverage:${d.coverage}</p>`;
+  c.appendChild(div);
+ });
+});
+</script>
+</body></html>
